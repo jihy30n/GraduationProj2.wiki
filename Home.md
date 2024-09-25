@@ -1,6 +1,6 @@
 # 2주차 기획안
 ### 기획안1
-![image](https://github.com/user-attachments/assets/0afb0db3-227d-440b-85be-2e322b8a8fe2)
+![image](https://github.com/user-attachments/assets/45640a34-98b3-441c-bda7-a3e2ac1bf867)
 
 ### 기획안2
 ![image](https://github.com/user-attachments/assets/3492ca7f-1df0-4549-9071-761163c5bba0)
